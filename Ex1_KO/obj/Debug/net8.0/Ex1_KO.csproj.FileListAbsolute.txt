@@ -1,0 +1,14 @@
+C:\Users\Acer\source\repos\Ex1_KO\obj\Debug\net8.0\Ex1_KO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Acer\source\repos\Ex1_KO\obj\Debug\net8.0\Ex1_KO.AssemblyInfoInputs.cache
+C:\Users\Acer\source\repos\Ex1_KO\obj\Debug\net8.0\Ex1_KO.AssemblyInfo.cs
+C:\Users\Acer\source\repos\Ex1_KO\obj\Debug\net8.0\Ex1_KO.csproj.CoreCompileInputs.cache
+C:\Users\Acer\source\repos\Ex1_KO\bin\Debug\net8.0\Ex1_KO.exe
+C:\Users\Acer\source\repos\Ex1_KO\bin\Debug\net8.0\Ex1_KO.deps.json
+C:\Users\Acer\source\repos\Ex1_KO\bin\Debug\net8.0\Ex1_KO.runtimeconfig.json
+C:\Users\Acer\source\repos\Ex1_KO\bin\Debug\net8.0\Ex1_KO.dll
+C:\Users\Acer\source\repos\Ex1_KO\bin\Debug\net8.0\Ex1_KO.pdb
+C:\Users\Acer\source\repos\Ex1_KO\obj\Debug\net8.0\Ex1_KO.dll
+C:\Users\Acer\source\repos\Ex1_KO\obj\Debug\net8.0\refint\Ex1_KO.dll
+C:\Users\Acer\source\repos\Ex1_KO\obj\Debug\net8.0\Ex1_KO.pdb
+C:\Users\Acer\source\repos\Ex1_KO\obj\Debug\net8.0\Ex1_KO.genruntimeconfig.cache
+C:\Users\Acer\source\repos\Ex1_KO\obj\Debug\net8.0\ref\Ex1_KO.dll
